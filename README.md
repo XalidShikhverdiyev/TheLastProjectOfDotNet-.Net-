@@ -1,11 +1,9 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:6366F1,100:00D9FF&height=250&section=header&text=AUCTION%20%26%20SALES&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=C%23%20Windows%20Forms%20Application&descAlignY=65"/>
+# 🔨 HƏRRAC VƏ SATIŞ SİSTEMİ
 
-# 🔨 Hərrac və Satış Sistemi
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&duration=2500&pause=700&color=38BDF8&center=true&vCenter=true&width=850&lines=Welcome+to+Auction+%26+Sales+System!;C%23+Windows+Forms+Application;Smart+Product+Management;Real-Time+Auction+System;Modern+Design+%7C+Powerful+Features"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2500&pause=700&color=38BDF8&center=true&vCenter=true&width=850&lines=AUCTION+%26+SALES+SYSTEM;Welcome+to+My+Project!;C%23+Windows+Forms+Application;Smart+Product+Management;Modern+Design+%7C+Powerful+Features"/>
 
 <br/>
 
@@ -19,7 +17,6 @@
 
 <img src="https://img.shields.io/badge/PROJECT-AUCTION%20SYSTEM-blueviolet?style=flat-square"/>
 <img src="https://img.shields.io/badge/TYPE-DESKTOP%20APP-blue?style=flat-square"/>
-<img src="https://img.shields.io/badge/STATUS-COMPLETED-success?style=flat-square"/>
 
 <br/><br/>
 
@@ -29,15 +26,17 @@
 
 ## 📑 Mündəricat
 
-- [🌌 Layihə haqqında](#-layihə-haqqında)
-- [🚀 Əsas funksiyalar](#-əsas-funksiyalar)
-- [⚙️ Texnologiyalar](#️-texnologiyalar)
-- [🧩 Windows Forms komponentləri](#-windows-forms-komponentləri)
-- [📊 İşləmə prinsipi](#-işləmə-prinsipi)
-- [📂 Layihənin strukturu](#-layihənin-strukturu)
-- [📥 Quraşdırma](#-quraşdırma)
-- [🔮 Gələcək planlar](#-gələcək-planlar)
-- [👨‍💻 Developer](#-developer)
+- 🌌 Layihə haqqında
+- 🚀 Əsas funksiyalar
+- 🛒 Satış sistemi
+- 🔨 Hərrac sistemi
+- 🔔 Bildiriş sistemi
+- ⚙️ Texnologiyalar
+- 📊 İşləmə prinsipi
+- 📂 Layihənin strukturu
+- 📥 Quraşdırma
+- 🔮 Gələcək planlar
+- 👨‍💻 Developer
 
 ## 🌌 Layihə haqqında
 
@@ -47,7 +46,7 @@
 
 Layihənin əsas məqsədi məhsulların idarə olunmasını, satış əməliyyatlarını və hərrac proseslərini vahid platformada birləşdirməkdir.
 
-Sistem müasir interfeysə, rahat idarəetmə mexanizminə və dinamik funksionallığa malikdir.
+Sistem müasir interfeysə və rahat idarəetmə mexanizminə malikdir.
 
 - 🎨 Müasir istifadəçi interfeysi
 - ⚡ Sürətli əməliyyatlar
@@ -109,11 +108,11 @@ Sistem müasir interfeysə, rahat idarəetmə mexanizminə və dinamik funksiona
 
 <img src="https://img.shields.io/badge/MODULE-NOTIFICATION%20CENTER-F59E0B?style=for-the-badge"/>
 
-- Alış əməliyyatları haqqında bildirişlər
-- Alıcı məlumatlarının göstərilməsi
-- Ödəniş məlumatlarının göstərilməsi
-- Bildiriş panelinin açılması
-- Bildiriş panelinin bağlanması
+- 📢 Alış əməliyyatları haqqında bildirişlər
+- 👤 Alıcı məlumatlarının göstərilməsi
+- 💳 Ödəniş məlumatlarının göstərilməsi
+- 📂 Bildiriş panelinin açılması
+- ❌ Bildiriş panelinin bağlanması
 
 ---
 
@@ -121,19 +120,21 @@ Sistem müasir interfeysə, rahat idarəetmə mexanizminə və dinamik funksiona
 
 <img src="https://img.shields.io/badge/MODULE-FULLSCREEN%20MODE-10B981?style=for-the-badge"/>
 
-- Proqramın geniş ekran rejimində açılması
-- F11 düyməsi ilə tam ekran rejimi
-- Rahat naviqasiya
-- Ayrı satış və hərrac səhifələri
-- Müasir vizual komponentlər
+- 🖥️ Proqramın geniş ekran rejimində açılması
+- ⌨️ F11 düyməsi ilə tam ekran rejimi
+- 🧭 Rahat naviqasiya
+- 📑 Ayrı satış və hərrac səhifələri
+- 🎨 Müasir vizual komponentlər
 
 <div align="center">
 
 <img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2200&pause=800&color=22D3EE&center=true&vCenter=true&width=700&lines=TECHNOLOGY+STACK;POWERED+BY+C%23;BUILT+WITH+WINDOWS+FORMS"/>
+
 </div>
 
-## ⚙️ Texnologiyalar
+## ⚙️ İstifadə olunan texnologiyalar
 
 <div align="center">
 
@@ -149,10 +150,6 @@ Sistem müasir interfeysə, rahat idarəetmə mexanizminə və dinamik funksiona
 | 🛠️ Visual Studio 2017 | İnkişaf mühiti |
 | 🔀 Git | Versiyaların idarə olunması |
 | 🐙 GitHub | Layihənin paylaşılması |
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2000&pause=800&color=22D3EE&center=true&vCenter=true&width=600&lines=Powered+by+C%23;Built+with+Windows+Forms;Developed+in+Visual+Studio"/>
 
 </div>
 
@@ -179,7 +176,7 @@ Sistem müasir interfeysə, rahat idarəetmə mexanizminə və dinamik funksiona
 
 </div>
 
-## 📊 İşləmə prinsipi
+## 📊 Sistemin işləmə prinsipi
 
 ### 🛒 Satış prosesi
 
@@ -268,12 +265,12 @@ graph LR
 │   └── Visual Studio Solution
 │
 └── 📘 README.md
-    └── Layihənin dokumentasiyası
+    └── Layihənin sənədləşdirilməsi
 ```
 
 ## 🧠 Kod arxitekturası
 
-Layihədə dizayn və funksional kodlar bir-birindən ayrı saxlanılmışdır.
+Layihədə dizayn və funksional kodlar ayrı fayllarda təşkil edilmişdir.
 
 | Fayl | Təyinatı |
 |:---|:---|
@@ -356,7 +353,15 @@ F11      → Full Screen
 | Platforma | .NET Framework |
 | Tətbiq növü | Desktop Application |
 
-## 🔮 Gələcək planlar
+<div align="center">
+
+<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2300&pause=900&color=F59E0B&center=true&vCenter=true&width=700&lines=THE+FUTURE+IS+HERE;NEW+FEATURES;CONTINUOUS+IMPROVEMENT"/>
+
+</div>
+
+## 🔮 Gələcək inkişaf planları
 
 - [ ] SQL Server verilənlər bazası
 - [ ] İstifadəçi qeydiyyatı
@@ -401,6 +406,7 @@ F11      → Full Screen
 <br/><br/>
 
 <img src="https://img.shields.io/github/followers/XalidShikhverdiyev?style=for-the-badge&logo=github&color=6366f1"/>
+
 <img src="https://komarev.com/ghpvc/?username=XalidShikhverdiyev&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS"/>
 
 </div>
@@ -417,17 +423,21 @@ F11      → Full Screen
 
 </div>
 
+<div align="center">
+
+<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
+
+</div>
+
 ## 💡 Developer Quote
 
 <div align="center">
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
+### "First, solve the problem. Then, write the code."
 
-</div>
+— John Johnson
 
-<div align="center">
-
-<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Think.+Code.+Create.;Never+Stop+Learning;Build+Something+Amazing"/>
 
 </div>
 
@@ -441,9 +451,9 @@ F11      → Full Screen
 
 <br/>
 
-<img src="https://img.shields.io/badge/⭐-STAR_THIS_PROJECT-FACC15?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/🍴-FORK_THIS_PROJECT-6366F1?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/💙-THANK_YOU-06B6D4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/STAR-THIS_PROJECT-FACC15?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/FORK-THIS_PROJECT-6366F1?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/THANK-YOU-06B6D4?style=for-the-badge"/>
 
 <br/><br/>
 
@@ -459,6 +469,6 @@ F11      → Full Screen
 
 **© 2026 Xalid Şixverdiyev**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:6366F1,100:00D9FF&height=150&section=footer"/>
+<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
 
 </div>
